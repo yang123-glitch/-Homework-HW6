@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kingm\\Desktop\\P10-7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6784895A-82A2-435D-9717-4D697D97397D}|P10-7.vcxproj|C:\\Users\\kingm\\Desktop\\P10-7\\P10-7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6784895A-82A2-435D-9717-4D697D97397D}|P10-7.vcxproj|solutionrelative:P10-7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "P10-7.cpp",
+              "DocumentMoniker": "C:\\Users\\kingm\\Desktop\\P10-7\\P10-7.cpp",
+              "RelativeDocumentMoniker": "P10-7.cpp",
+              "ToolTip": "C:\\Users\\kingm\\Desktop\\P10-7\\P10-7.cpp",
+              "RelativeToolTip": "P10-7.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T14:36:24.926Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
